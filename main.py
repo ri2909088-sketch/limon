@@ -242,7 +242,7 @@ bot_settings = {
     "cooldown": 10,
     "num_req": 3,
     "num_share": 1, 
-    "support_link": "https://t.me/your_support",
+    "support_link": "https://t.me/otprcvmethod0986748",
     "w_methods": ["bKash", "Nagad"],
     "w_group": "", 
     
