@@ -228,7 +228,7 @@ bot_settings = {
     "admins": [OWNER_ID],
     "panels": [], 
     "fw_groups": [], 
-    "otp_link": "https://t.me/your_otp_group",  # OTP Group / channel button link
+    "otp_link": "https://t.me/otpgroup8578",  # OTP Group / channel button link
     "fresh_number_link": "",                    # blank = bot deep-link that opens Get Number
     "proxy_bot_link": "",                       # Proxy Bot button link (optional)
     "withdraw_on": True,
