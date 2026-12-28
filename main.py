@@ -14,7 +14,7 @@ from concurrent.futures import ThreadPoolExecutor
 from bs4 import BeautifulSoup
 from datetime import datetime 
 from urllib.parse import urljoin, quote, unquote, urlparse
-
+from flask import Flask
 # ==========================================
 # Configuration (Token & Owner ID)
 # ==========================================
@@ -14386,7 +14386,17 @@ def main():
         except Exception as e:
             log_admin_error("main_getUpdates_loop", e)
             time.sleep(2)
+app = Flask(__name__)
 
+@app.route("/")
+def home():
+    return "OK", 200
+
+def run_web():
+    port = int(os.environ.get("PORT", 10000))
+    app.run(host="0.0.0.0", port=port)
+
+threading.Thread(target=run_web, daemon=True).start()
 if __name__ == "__main__":
     # 🌟 VPS CRASH FIX: Auto-restart main() if it crashes with exponential backoff
     _restart_delay = 5
