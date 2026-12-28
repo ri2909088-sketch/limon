@@ -18,7 +18,7 @@ from flask import Flask
 # ==========================================
 # Configuration (Token & Owner ID)
 # ==========================================
-TOKEN = os.environ.get("BOT_TOKEN", "8797488348:AAFcc2izshIwSXvavqwrlxY-WFllm92DaVU")
+TOKEN = os.environ.get("BOT_TOKEN", "8797488348:AAHLNqkqyNTkXznbHxAwGW_XI-_YmWC2VUc")
 BASE_URL = f"https://api.telegram.org/bot{TOKEN}"
 FILE_URL = f"https://api.telegram.org/file/bot{TOKEN}/"
 
